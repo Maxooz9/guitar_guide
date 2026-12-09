@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Песни и мелодии — Гитарный путеводитель</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .sub-menu {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0 35px 0;
+        }
+        /* Подсветка активной подвкладки */
+        .sub-menu .nav-btn.active {
+            border: 2px solid #ffffff;
+        }
+        .notes-gallery {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            padding: 10px 0 30px 0;
+        }
+        .notes-gallery img {
+            width: 90%;
+            max-width: 1100px;
+            height: auto;
+            filter: invert(1);
+            mix-blend-mode: screen;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="title-box">
+            <img src="../guitar.jpg" alt="фото гитары">
+            <h1><a href="../index.html" class="title-link">Гитарный путеводитель</a></h1>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="lessons.html" class="nav-btn">Основные уроки</a>
+            <a href="chords.html" class="nav-btn">Аккорды</a>
+            <a href="notes.html" class="nav-btn">Ноты</a>
+            <a href="songs.html" class="nav-btn">Песни и мелодии</a>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <h2>Песни и мелодии</h2>
+
+        <!-- Две кнопки подменю -->
+        <div class="sub-menu">
+            <a href="songs.html" class="nav-btn active">Нотные песни</a>
+            <a href="songs-chords.html" class="nav-btn">Аккордные песни</a>
+        </div>
+
+        <div class="notes-gallery">
+            <img src="../img_notes/0-Sol-Fa-Mi-Full-Score.jpg" alt="Sol-Fa-Mi">
+            <img src="../img_notes/1-Solnyshko-768x155.png" alt="Солнышко">
+            <img src="../img_notes/2-To-pohod-768x257.png" alt="То поход">
+            <img src="../img_notes/3-Note-by-note-222-768x253.png" alt="Нота за нотой">
+            <img src="../img_notes/4-Lesenka.png" alt="Лесенка">
+            <img src="../img_notes/5-First-Class-768x255.png" alt="Первый класс">
+            <img src="../img_notes/6-Djingle-768x505.png" alt="Джингл">
+            <img src="../img_notes/7-Hanschen-kleine222-768x493.png" alt="Hanschen kleine">
+            <img src="../img_notes/8-Kolybelnaya2222.png" alt="Колыбельная">
+            <img src="../img_notes/9-Kubok-768x254.png" alt="Кубок">
+            <img src="../img_notes/10-vo-sadu-li-768x273.png" alt="Во саду ли">
+            <img src="../img_notes/12-na-solnyshke-1.png" alt="На солнышке">
+            <img src="../img_notes/13-morozzzzz-768x406.png" alt="Мороз">
+            <img src="../img_notes/14-U-babusiiii-768x267.png" alt="У бабуси">
+            <img src="../img_notes/ttttttttttttttt-768x370.png" alt="Ноты">
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p><strong>Автор проекта:</strong> Иванов Сергей Антонович </p>
+
+        <div class="sources-box">
+            <p><strong>Использованные источники:</strong></p>
+            <ul>
+                <li>Самоучитель игры по нотам — <a href="https://guitarmaestro.ru" target="_blank" rel="noopener noreferrer">GuitarMaestro.ru</a></li>
+                <li>Схемы аккордов и разборы песен — <a href="https://tuneronline.ru/chords/" target="_blank" rel="noopener noreferrer">tuneronline.ru</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
